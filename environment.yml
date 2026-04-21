@@ -1,0 +1,19 @@
+name: inverse-em
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - scipy
+  - matplotlib
+  - pandas
+  - jupyterlab
+  - scikit-learn
+  - pytorch
+  - torchvision
+  - pip
+  - pip:
+      - tqdm
+      - pyyaml
+      - deepxde   # for PINNs
+      - pyro-ppl  # for Bayesian
